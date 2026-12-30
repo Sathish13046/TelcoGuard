@@ -1,0 +1,29 @@
+[theme]
+base = "light"
+primaryColor = "#2f6b4a"
+backgroundColor = "#f5f7f3"
+secondaryBackgroundColor = "#eaefe8"
+textColor = "#17201b"
+borderColor = "#dde5da"
+baseRadius = "10px"
+blueColor = "#2f6b4a"
+blueBackgroundColor = "#e4efe5"
+blueTextColor = "#1f4d36"
+
+[theme.sidebar]
+primaryColor = "#9cc5a1"
+backgroundColor = "#112a1e"
+secondaryBackgroundColor = "#1b3b2b"
+textColor = "#f1f6f1"
+borderColor = "#335743"
+
+[server]
+# In megabytes. 5 TB = 5 * 1024 * 1024 MB. This only raises the upload box limit;
+# the real capacity depends on your computer's memory (see MAX_FILE_MB in app.py).
+maxUploadSize = 5242880
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,801 @@
+customerID,Contract,tenure,MonthlyCharges,Churn
+DEMO-0001,One year,44,68.66,No
+DEMO-0002,Two year,58,47.56,No
+DEMO-0003,Two year,60,34.63,No
+DEMO-0004,Month-to-month,48,96.51,Yes
+DEMO-0005,Month-to-month,5,31.01,Yes
+DEMO-0006,Two year,66,47.69,No
+DEMO-0007,Month-to-month,1,91.93,No
+DEMO-0008,Two year,42,47.92,No
+DEMO-0009,Two year,72,111.28,No
+DEMO-0010,Month-to-month,14,36.0,No
+DEMO-0011,Month-to-month,20,70.18,No
+DEMO-0012,Month-to-month,20,71.19,No
+DEMO-0013,Month-to-month,12,67.55,No
+DEMO-0014,Month-to-month,17,94.12,Yes
+DEMO-0015,Month-to-month,49,23.47,No
+DEMO-0016,One year,63,71.95,No
+DEMO-0017,Two year,38,95.61,No
+DEMO-0018,Two year,46,23.92,No
+DEMO-0019,One year,61,71.99,No
+DEMO-0020,Two year,53,61.74,No
+DEMO-0021,Month-to-month,32,58.25,No
+DEMO-0022,Month-to-month,4,71.16,Yes
+DEMO-0023,One year,47,79.6,No
+DEMO-0024,Month-to-month,3,87.25,Yes
+DEMO-0025,Month-to-month,13,106.13,Yes
+DEMO-0026,Month-to-month,5,82.69,Yes
+DEMO-0027,Month-to-month,9,115.9,Yes
+DEMO-0028,Two year,46,83.49,No
+DEMO-0029,One year,43,45.11,No
+DEMO-0030,Month-to-month,23,33.28,No
+DEMO-0031,Month-to-month,5,25.88,No
+DEMO-0032,Month-to-month,7,45.02,Yes
+DEMO-0033,Month-to-month,6,30.56,No
+DEMO-0034,Month-to-month,17,85.29,No
+DEMO-0035,One year,72,85.88,No
+DEMO-0036,Month-to-month,7,78.37,Yes
+DEMO-0037,Month-to-month,8,56.13,Yes
+DEMO-0038,Month-to-month,19,64.0,No
+DEMO-0039,Two year,42,44.17,No
+DEMO-0040,Month-to-month,10,108.11,No
+DEMO-0041,Month-to-month,15,20.54,No
+DEMO-0042,Two year,55,50.1,No
+DEMO-0043,Month-to-month,4,74.56,Yes
+DEMO-0044,Two year,50,36.52,No
+DEMO-0045,One year,28,101.86,No
+DEMO-0046,One year,40,65.6,No
+DEMO-0047,Month-to-month,12,54.94,Yes
+DEMO-0048,Month-to-month,26,25.09,Yes
+DEMO-0049,Month-to-month,18,46.27,Yes
+DEMO-0050,Two year,61,76.2,No
+DEMO-0051,Month-to-month,3,46.28,No
+DEMO-0052,One year,8,23.38,No
+DEMO-0053,Month-to-month,11,75.22,Yes
+DEMO-0054,Month-to-month,4,48.48,Yes
+DEMO-0055,Month-to-month,4,101.1,No
+DEMO-0056,Month-to-month,11,86.1,Yes
+DEMO-0057,Two year,66,88.98,No
+DEMO-0058,Month-to-month,47,105.35,No
+DEMO-0059,Two year,72,97.57,No
+DEMO-0060,One year,42,50.94,No
+DEMO-0061,One year,55,74.19,No
+DEMO-0062,One year,34,44.11,No
+DEMO-0063,One year,62,38.55,No
+DEMO-0064,Month-to-month,1,38.97,No
+DEMO-0065,Month-to-month,26,29.77,No
+DEMO-0066,Month-to-month,15,42.19,Yes
+DEMO-0067,Month-to-month,9,40.8,No
+DEMO-0068,Month-to-month,11,84.24,No
+DEMO-0069,Two year,60,43.39,No
+DEMO-0070,Month-to-month,7,23.53,No
+DEMO-0071,One year,58,59.9,No
+DEMO-0072,Month-to-month,3,38.49,Yes
+DEMO-0073,Two year,72,85.87,No
+DEMO-0074,One year,42,40.51,No
+DEMO-0075,Month-to-month,26,73.03,No
+DEMO-0076,Two year,50,36.07,No
+DEMO-0077,Two year,26,65.77,No
+DEMO-0078,Two year,44,103.12,No
+DEMO-0079,One year,38,48.42,No
+DEMO-0080,Month-to-month,35,70.14,Yes
+DEMO-0081,Month-to-month,29,61.55,No
+DEMO-0082,Two year,44,25.79,No
+DEMO-0083,One year,14,21.01,No
+DEMO-0084,Month-to-month,10,100.72,No
+DEMO-0085,Two year,42,52.01,No
+DEMO-0086,One year,72,85.55,No
+DEMO-0087,One year,23,59.03,No
+DEMO-0088,Month-to-month,13,100.32,Yes
+DEMO-0089,Month-to-month,25,37.92,No
+DEMO-0090,Month-to-month,33,65.93,No
+DEMO-0091,Month-to-month,24,72.19,Yes
+DEMO-0092,Two year,29,95.98,No
+DEMO-0093,Month-to-month,5,21.86,No
+DEMO-0094,Month-to-month,5,54.16,No
+DEMO-0095,Month-to-month,2,65.09,Yes
+DEMO-0096,One year,63,76.12,No
+DEMO-0097,Month-to-month,12,32.72,No
+DEMO-0098,Month-to-month,14,71.73,No
+DEMO-0099,Month-to-month,23,86.27,No
+DEMO-0100,Month-to-month,10,90.11,Yes
+DEMO-0101,Two year,56,40.76,No
+DEMO-0102,One year,51,61.76,No
+DEMO-0103,Month-to-month,9,47.9,No
+DEMO-0104,Month-to-month,5,56.6,No
+DEMO-0105,Two year,56,54.21,No
+DEMO-0106,Month-to-month,63,110.68,No
+DEMO-0107,One year,72,20.3,No
+DEMO-0108,One year,36,110.93,No
+DEMO-0109,Month-to-month,21,22.21,No
+DEMO-0110,Month-to-month,15,26.56,No
+DEMO-0111,Two year,59,38.98,No
+DEMO-0112,Two year,45,46.82,No
+DEMO-0113,Month-to-month,6,102.2,No
+DEMO-0114,Two year,60,100.59,No
+DEMO-0115,Month-to-month,2,109.65,No
+DEMO-0116,One year,62,56.8,No
+DEMO-0117,Two year,72,20.54,No
+DEMO-0118,Month-to-month,4,79.7,Yes
+DEMO-0119,Month-to-month,2,106.22,Yes
+DEMO-0120,Two year,72,29.42,No
+DEMO-0121,Month-to-month,23,99.3,No
+DEMO-0122,One year,25,19.17,No
+DEMO-0123,Two year,72,90.03,No
+DEMO-0124,Month-to-month,11,66.85,No
+DEMO-0125,One year,42,107.1,Yes
+DEMO-0126,Month-to-month,1,103.87,Yes
+DEMO-0127,Month-to-month,29,23.51,No
+DEMO-0128,Month-to-month,6,67.32,No
+DEMO-0129,Month-to-month,2,42.48,Yes
+DEMO-0130,Month-to-month,72,61.62,No
+DEMO-0131,Two year,43,25.43,No
+DEMO-0132,One year,59,53.97,No
+DEMO-0133,Month-to-month,6,58.63,No
+DEMO-0134,Month-to-month,29,19.38,Yes
+DEMO-0135,Two year,38,65.03,No
+DEMO-0136,Month-to-month,2,105.78,Yes
+DEMO-0137,Two year,58,24.89,No
+DEMO-0138,Month-to-month,7,110.64,No
+DEMO-0139,Month-to-month,57,66.46,Yes
+DEMO-0140,Two year,71,39.43,No
+DEMO-0141,One year,39,113.0,No
+DEMO-0142,One year,70,64.93,No
+DEMO-0143,Month-to-month,11,61.38,No
+DEMO-0144,Two year,54,55.52,No
+DEMO-0145,Month-to-month,11,104.49,Yes
+DEMO-0146,Two year,50,31.6,No
+DEMO-0147,Month-to-month,17,39.42,No
+DEMO-0148,Month-to-month,7,46.47,No
+DEMO-0149,Month-to-month,19,25.06,No
+DEMO-0150,Two year,72,100.88,No
+DEMO-0151,Month-to-month,3,66.4,Yes
+DEMO-0152,Two year,62,77.35,No
+DEMO-0153,One year,65,104.89,No
+DEMO-0154,One year,35,66.99,No
+DEMO-0155,One year,37,45.8,No
+DEMO-0156,Two year,57,70.53,No
+DEMO-0157,Month-to-month,12,67.52,No
+DEMO-0158,Month-to-month,19,47.99,Yes
+DEMO-0159,Month-to-month,19,41.48,No
+DEMO-0160,Month-to-month,12,53.71,No
+DEMO-0161,Month-to-month,27,90.3,Yes
+DEMO-0162,Two year,64,35.04,No
+DEMO-0163,Two year,58,115.62,No
+DEMO-0164,Month-to-month,7,41.82,No
+DEMO-0165,One year,36,45.45,No
+DEMO-0166,Month-to-month,6,30.92,No
+DEMO-0167,One year,49,57.01,No
+DEMO-0168,One year,18,55.07,No
+DEMO-0169,Month-to-month,25,85.14,Yes
+DEMO-0170,Two year,59,105.92,No
+DEMO-0171,Month-to-month,19,43.04,No
+DEMO-0172,One year,50,97.51,No
+DEMO-0173,One year,35,48.9,No
+DEMO-0174,Month-to-month,16,58.45,No
+DEMO-0175,Month-to-month,24,31.44,No
+DEMO-0176,Month-to-month,4,105.59,Yes
+DEMO-0177,Two year,26,55.21,No
+DEMO-0178,Two year,41,86.98,No
+DEMO-0179,One year,53,21.56,No
+DEMO-0180,Month-to-month,12,86.62,Yes
+DEMO-0181,Two year,37,40.95,No
+DEMO-0182,Two year,58,62.79,No
+DEMO-0183,Two year,48,84.36,No
+DEMO-0184,Month-to-month,14,35.56,No
+DEMO-0185,Two year,51,70.14,No
+DEMO-0186,Month-to-month,22,100.06,No
+DEMO-0187,Month-to-month,11,34.85,No
+DEMO-0188,Month-to-month,3,64.36,No
+DEMO-0189,Month-to-month,1,36.85,No
+DEMO-0190,Month-to-month,17,32.9,No
+DEMO-0191,Month-to-month,6,66.53,No
+DEMO-0192,One year,44,63.3,No
+DEMO-0193,Month-to-month,1,81.45,Yes
+DEMO-0194,One year,20,102.21,No
+DEMO-0195,Month-to-month,17,87.54,Yes
+DEMO-0196,One year,39,51.62,No
+DEMO-0197,Month-to-month,30,66.15,No
+DEMO-0198,Month-to-month,35,84.36,Yes
+DEMO-0199,Two year,39,100.36,No
+DEMO-0200,Month-to-month,28,85.23,Yes
+DEMO-0201,Two year,55,67.75,No
+DEMO-0202,One year,16,31.95,No
+DEMO-0203,One year,41,103.22,No
+DEMO-0204,Month-to-month,5,46.29,Yes
+DEMO-0205,One year,47,58.29,No
+DEMO-0206,Month-to-month,13,104.81,Yes
+DEMO-0207,Two year,39,39.11,No
+DEMO-0208,Two year,46,107.64,No
+DEMO-0209,Two year,62,41.22,No
+DEMO-0210,Month-to-month,2,27.46,Yes
+DEMO-0211,Month-to-month,2,68.82,Yes
+DEMO-0212,Month-to-month,40,96.15,Yes
+DEMO-0213,Month-to-month,2,58.03,Yes
+DEMO-0214,One year,57,100.75,No
+DEMO-0215,Two year,51,57.45,No
+DEMO-0216,Month-to-month,18,98.06,Yes
+DEMO-0217,Two year,72,29.94,No
+DEMO-0218,Two year,53,46.49,No
+DEMO-0219,Month-to-month,25,30.88,Yes
+DEMO-0220,Two year,55,90.74,No
+DEMO-0221,Two year,50,64.55,No
+DEMO-0222,Month-to-month,10,82.59,Yes
+DEMO-0223,One year,64,42.12,No
+DEMO-0224,One year,24,90.26,No
+DEMO-0225,One year,17,115.3,No
+DEMO-0226,Month-to-month,9,26.67,No
+DEMO-0227,One year,69,49.92,No
+DEMO-0228,One year,51,103.33,No
+DEMO-0229,Two year,36,101.61,No
+DEMO-0230,Two year,56,103.59,No
+DEMO-0231,Month-to-month,20,40.98,No
+DEMO-0232,One year,70,73.63,No
+DEMO-0233,Two year,49,27.35,No
+DEMO-0234,Two year,51,60.81,No
+DEMO-0235,Month-to-month,19,74.88,No
+DEMO-0236,Month-to-month,72,44.08,No
+DEMO-0237,One year,51,59.95,No
+DEMO-0238,Month-to-month,12,54.52,Yes
+DEMO-0239,One year,21,27.21,No
+DEMO-0240,Two year,72,25.65,No
+DEMO-0241,Month-to-month,8,94.77,No
+DEMO-0242,Month-to-month,23,19.28,Yes
+DEMO-0243,Month-to-month,20,114.66,Yes
+DEMO-0244,One year,58,106.02,No
+DEMO-0245,Month-to-month,2,114.77,Yes
+DEMO-0246,Month-to-month,2,95.21,Yes
+DEMO-0247,Month-to-month,5,19.24,No
+DEMO-0248,One year,51,30.25,No
+DEMO-0249,Two year,55,49.91,No
+DEMO-0250,Month-to-month,11,36.59,Yes
+DEMO-0251,Month-to-month,16,24.87,No
+DEMO-0252,Month-to-month,13,107.95,Yes
+DEMO-0253,Month-to-month,1,107.29,Yes
+DEMO-0254,Month-to-month,5,93.4,No
+DEMO-0255,Month-to-month,28,43.55,No
+DEMO-0256,Month-to-month,27,101.68,No
+DEMO-0257,Month-to-month,35,98.46,Yes
+DEMO-0258,One year,30,50.39,No
+DEMO-0259,One year,23,31.38,No
+DEMO-0260,Month-to-month,17,32.15,No
+DEMO-0261,Month-to-month,18,58.67,No
+DEMO-0262,Two year,62,99.72,No
+DEMO-0263,Month-to-month,55,26.4,Yes
+DEMO-0264,Month-to-month,11,60.68,No
+DEMO-0265,Month-to-month,29,53.4,No
+DEMO-0266,Month-to-month,26,105.56,No
+DEMO-0267,Two year,42,33.84,No
+DEMO-0268,Month-to-month,41,82.59,Yes
+DEMO-0269,Month-to-month,11,50.33,No
+DEMO-0270,Two year,57,81.71,No
+DEMO-0271,One year,36,98.76,Yes
+DEMO-0272,Month-to-month,3,98.99,Yes
+DEMO-0273,Month-to-month,6,101.02,Yes
+DEMO-0274,Two year,61,47.38,No
+DEMO-0275,Month-to-month,1,45.76,Yes
+DEMO-0276,One year,38,30.9,No
+DEMO-0277,Month-to-month,2,43.77,No
+DEMO-0278,One year,49,30.58,No
+DEMO-0279,Two year,56,95.05,No
+DEMO-0280,Two year,57,23.59,No
+DEMO-0281,One year,55,37.6,No
+DEMO-0282,Month-to-month,18,95.65,Yes
+DEMO-0283,Month-to-month,4,93.54,Yes
+DEMO-0284,Month-to-month,23,113.43,Yes
+DEMO-0285,One year,23,56.21,No
+DEMO-0286,Month-to-month,1,23.38,Yes
+DEMO-0287,Month-to-month,20,97.39,No
+DEMO-0288,Month-to-month,1,46.77,No
+DEMO-0289,One year,50,94.0,No
+DEMO-0290,Two year,60,20.88,No
+DEMO-0291,Month-to-month,38,22.38,No
+DEMO-0292,Month-to-month,16,77.02,Yes
+DEMO-0293,Two year,50,85.36,No
+DEMO-0294,One year,22,73.51,No
+DEMO-0295,One year,53,70.62,No
+DEMO-0296,Two year,33,76.92,No
+DEMO-0297,Two year,51,31.7,No
+DEMO-0298,Two year,72,25.17,No
+DEMO-0299,Two year,57,52.89,No
+DEMO-0300,Month-to-month,4,72.13,No
+DEMO-0301,One year,63,43.14,No
+DEMO-0302,Month-to-month,40,36.36,No
+DEMO-0303,One year,44,62.3,No
+DEMO-0304,One year,49,58.74,No
+DEMO-0305,One year,53,45.06,No
+DEMO-0306,Month-to-month,3,108.92,Yes
+DEMO-0307,Month-to-month,49,110.47,Yes
+DEMO-0308,Month-to-month,17,23.54,Yes
+DEMO-0309,Month-to-month,3,65.57,No
+DEMO-0310,Two year,41,42.06,No
+DEMO-0311,Month-to-month,21,51.6,No
+DEMO-0312,Month-to-month,26,21.76,Yes
+DEMO-0313,Month-to-month,28,26.77,No
+DEMO-0314,One year,36,22.25,Yes
+DEMO-0315,Month-to-month,7,31.19,No
+DEMO-0316,Two year,39,81.98,No
+DEMO-0317,Two year,57,26.6,No
+DEMO-0318,Month-to-month,5,104.94,Yes
+DEMO-0319,Month-to-month,21,96.85,Yes
+DEMO-0320,Two year,58,45.12,No
+DEMO-0321,Two year,66,86.08,No
+DEMO-0322,Month-to-month,29,111.34,Yes
+DEMO-0323,One year,31,30.28,No
+DEMO-0324,Two year,24,73.33,No
+DEMO-0325,Two year,52,64.16,No
+DEMO-0326,Month-to-month,16,49.1,Yes
+DEMO-0327,Month-to-month,15,46.93,Yes
+DEMO-0328,Two year,50,27.39,No
+DEMO-0329,Month-to-month,17,81.77,No
+DEMO-0330,Month-to-month,15,38.18,No
+DEMO-0331,One year,46,60.0,No
+DEMO-0332,Month-to-month,1,109.03,Yes
+DEMO-0333,One year,3,52.78,No
+DEMO-0334,Month-to-month,22,49.67,Yes
+DEMO-0335,Two year,58,109.45,No
+DEMO-0336,Month-to-month,8,75.61,No
+DEMO-0337,Two year,37,74.34,No
+DEMO-0338,Month-to-month,7,40.57,No
+DEMO-0339,Month-to-month,18,81.2,Yes
+DEMO-0340,Month-to-month,33,55.78,No
+DEMO-0341,Month-to-month,29,71.75,Yes
+DEMO-0342,Month-to-month,12,57.57,No
+DEMO-0343,One year,51,26.86,No
+DEMO-0344,Month-to-month,9,104.14,No
+DEMO-0345,Month-to-month,26,86.1,Yes
+DEMO-0346,Two year,72,111.95,No
+DEMO-0347,Two year,61,48.73,No
+DEMO-0348,Two year,67,46.3,No
+DEMO-0349,Month-to-month,45,32.16,No
+DEMO-0350,Month-to-month,26,48.65,No
+DEMO-0351,Month-to-month,3,50.53,Yes
+DEMO-0352,Month-to-month,51,36.84,No
+DEMO-0353,Month-to-month,27,44.67,No
+DEMO-0354,Month-to-month,7,47.52,No
+DEMO-0355,Month-to-month,5,102.22,No
+DEMO-0356,Month-to-month,7,62.29,No
+DEMO-0357,Two year,44,98.52,No
+DEMO-0358,Month-to-month,2,23.83,Yes
+DEMO-0359,Month-to-month,37,37.28,No
+DEMO-0360,One year,65,111.41,No
+DEMO-0361,Month-to-month,23,23.88,No
+DEMO-0362,Month-to-month,1,25.74,No
+DEMO-0363,Month-to-month,72,69.24,No
+DEMO-0364,Month-to-month,33,47.11,No
+DEMO-0365,One year,62,37.84,No
+DEMO-0366,Month-to-month,3,78.05,No
+DEMO-0367,Month-to-month,45,78.08,Yes
+DEMO-0368,Two year,54,37.24,No
+DEMO-0369,Two year,65,71.29,No
+DEMO-0370,Month-to-month,5,63.12,No
+DEMO-0371,Month-to-month,3,101.11,Yes
+DEMO-0372,Month-to-month,12,25.64,No
+DEMO-0373,Two year,57,41.61,No
+DEMO-0374,Two year,48,73.81,No
+DEMO-0375,Month-to-month,3,22.24,No
+DEMO-0376,Two year,62,101.03,No
+DEMO-0377,Month-to-month,48,112.92,Yes
+DEMO-0378,Month-to-month,5,50.84,No
+DEMO-0379,Month-to-month,39,94.15,No
+DEMO-0380,Two year,35,43.16,No
+DEMO-0381,Month-to-month,12,110.96,Yes
+DEMO-0382,Month-to-month,61,39.54,No
+DEMO-0383,One year,61,19.57,No
+DEMO-0384,Month-to-month,8,25.62,Yes
+DEMO-0385,Month-to-month,25,63.49,No
+DEMO-0386,Month-to-month,7,22.72,No
+DEMO-0387,Two year,55,114.1,No
+DEMO-0388,Two year,34,80.22,No
+DEMO-0389,Two year,57,74.18,No
+DEMO-0390,Two year,58,79.75,No
+DEMO-0391,One year,24,59.57,No
+DEMO-0392,Two year,47,104.92,No
+DEMO-0393,One year,53,88.14,No
+DEMO-0394,One year,39,60.74,No
+DEMO-0395,Month-to-month,1,46.55,Yes
+DEMO-0396,Month-to-month,10,33.0,Yes
+DEMO-0397,One year,25,49.57,No
+DEMO-0398,Month-to-month,13,53.26,No
+DEMO-0399,Two year,69,26.8,No
+DEMO-0400,One year,72,108.72,No
+DEMO-0401,Month-to-month,41,44.02,No
+DEMO-0402,Two year,43,71.38,No
+DEMO-0403,Month-to-month,9,25.41,No
+DEMO-0404,Month-to-month,17,72.55,No
+DEMO-0405,Month-to-month,4,81.66,No
+DEMO-0406,Two year,36,26.74,No
+DEMO-0407,One year,29,113.63,No
+DEMO-0408,Two year,72,34.82,No
+DEMO-0409,Month-to-month,6,44.5,No
+DEMO-0410,Two year,52,90.44,No
+DEMO-0411,One year,18,51.66,No
+DEMO-0412,One year,21,104.04,No
+DEMO-0413,Two year,68,42.11,No
+DEMO-0414,Month-to-month,5,49.46,Yes
+DEMO-0415,Month-to-month,35,86.15,Yes
+DEMO-0416,One year,31,102.42,No
+DEMO-0417,Two year,64,104.73,No
+DEMO-0418,Month-to-month,68,46.95,No
+DEMO-0419,One year,42,70.5,No
+DEMO-0420,Month-to-month,12,58.86,Yes
+DEMO-0421,One year,19,84.58,No
+DEMO-0422,Two year,64,41.06,No
+DEMO-0423,Month-to-month,18,100.39,No
+DEMO-0424,One year,46,88.19,No
+DEMO-0425,Month-to-month,13,35.96,No
+DEMO-0426,Two year,52,49.46,No
+DEMO-0427,Month-to-month,9,51.61,No
+DEMO-0428,Month-to-month,11,109.21,No
+DEMO-0429,One year,60,63.24,No
+DEMO-0430,Month-to-month,5,78.78,Yes
+DEMO-0431,One year,38,109.28,No
+DEMO-0432,Month-to-month,8,57.47,No
+DEMO-0433,One year,52,110.78,No
+DEMO-0434,One year,48,47.34,No
+DEMO-0435,Two year,72,20.24,No
+DEMO-0436,Month-to-month,27,28.96,Yes
+DEMO-0437,Month-to-month,1,86.15,Yes
+DEMO-0438,One year,42,55.99,No
+DEMO-0439,One year,69,99.85,No
+DEMO-0440,Month-to-month,2,70.7,Yes
+DEMO-0441,One year,40,85.51,No
+DEMO-0442,Month-to-month,2,53.2,No
+DEMO-0443,Month-to-month,14,75.97,Yes
+DEMO-0444,Two year,52,86.71,No
+DEMO-0445,Month-to-month,6,55.55,No
+DEMO-0446,Month-to-month,21,66.61,No
+DEMO-0447,One year,8,100.83,No
+DEMO-0448,One year,54,109.14,No
+DEMO-0449,One year,27,52.98,Yes
+DEMO-0450,Two year,72,25.5,No
+DEMO-0451,Month-to-month,38,100.69,Yes
+DEMO-0452,One year,47,62.38,No
+DEMO-0453,Two year,52,113.02,No
+DEMO-0454,One year,72,92.99,No
+DEMO-0455,One year,48,54.7,No
+DEMO-0456,Month-to-month,25,101.48,Yes
+DEMO-0457,One year,31,72.14,No
+DEMO-0458,Month-to-month,13,88.2,No
+DEMO-0459,One year,45,104.84,No
+DEMO-0460,Month-to-month,1,75.28,No
+DEMO-0461,Month-to-month,7,110.9,Yes
+DEMO-0462,One year,41,57.64,No
+DEMO-0463,Month-to-month,5,55.74,Yes
+DEMO-0464,Month-to-month,71,81.1,No
+DEMO-0465,Two year,38,58.28,No
+DEMO-0466,Month-to-month,4,87.62,Yes
+DEMO-0467,Two year,28,70.53,No
+DEMO-0468,Two year,72,91.01,No
+DEMO-0469,Month-to-month,35,99.1,No
+DEMO-0470,One year,70,74.04,No
+DEMO-0471,Month-to-month,12,107.7,Yes
+DEMO-0472,Month-to-month,2,94.77,Yes
+DEMO-0473,Two year,63,102.13,No
+DEMO-0474,One year,12,20.89,No
+DEMO-0475,One year,72,20.5,No
+DEMO-0476,One year,1,80.56,No
+DEMO-0477,One year,68,51.3,No
+DEMO-0478,One year,70,103.68,No
+DEMO-0479,Month-to-month,32,57.0,No
+DEMO-0480,Month-to-month,4,91.16,Yes
+DEMO-0481,Month-to-month,6,42.87,No
+DEMO-0482,Month-to-month,15,80.06,No
+DEMO-0483,Month-to-month,26,106.36,Yes
+DEMO-0484,Two year,60,102.62,No
+DEMO-0485,Month-to-month,21,54.55,Yes
+DEMO-0486,Month-to-month,8,65.74,No
+DEMO-0487,Month-to-month,30,70.93,Yes
+DEMO-0488,One year,35,52.42,No
+DEMO-0489,Two year,42,65.94,No
+DEMO-0490,Two year,46,112.56,No
+DEMO-0491,Month-to-month,19,104.34,No
+DEMO-0492,Month-to-month,27,49.51,Yes
+DEMO-0493,Two year,72,85.34,No
+DEMO-0494,Month-to-month,13,111.0,Yes
+DEMO-0495,One year,28,54.13,No
+DEMO-0496,Month-to-month,17,101.3,Yes
+DEMO-0497,Two year,71,96.34,No
+DEMO-0498,Month-to-month,32,105.01,No
+DEMO-0499,Month-to-month,35,27.18,No
+DEMO-0500,Month-to-month,10,108.53,Yes
+DEMO-0501,Month-to-month,19,114.16,No
+DEMO-0502,Two year,40,42.41,No
+DEMO-0503,Two year,64,80.41,No
+DEMO-0504,Month-to-month,37,27.74,No
+DEMO-0505,Two year,72,77.43,No
+DEMO-0506,Month-to-month,14,87.73,Yes
+DEMO-0507,Month-to-month,23,91.32,No
+DEMO-0508,Month-to-month,9,102.12,Yes
+DEMO-0509,Month-to-month,11,47.46,No
+DEMO-0510,Month-to-month,3,30.25,No
+DEMO-0511,One year,46,98.25,No
+DEMO-0512,Two year,57,21.49,No
+DEMO-0513,Month-to-month,19,41.61,No
+DEMO-0514,One year,42,41.98,No
+DEMO-0515,Two year,61,94.19,No
+DEMO-0516,Month-to-month,10,61.88,Yes
+DEMO-0517,Month-to-month,33,100.26,No
+DEMO-0518,One year,30,83.79,No
+DEMO-0519,Month-to-month,37,100.76,No
+DEMO-0520,One year,48,95.25,No
+DEMO-0521,Month-to-month,20,104.37,Yes
+DEMO-0522,One year,63,45.78,No
+DEMO-0523,Month-to-month,8,53.48,Yes
+DEMO-0524,Month-to-month,12,79.96,No
+DEMO-0525,Month-to-month,13,75.54,Yes
+DEMO-0526,One year,7,94.44,No
+DEMO-0527,Month-to-month,3,97.43,Yes
+DEMO-0528,Two year,30,48.58,No
+DEMO-0529,Month-to-month,17,30.73,Yes
+DEMO-0530,Month-to-month,4,90.91,No
+DEMO-0531,Month-to-month,25,85.66,No
+DEMO-0532,Month-to-month,6,45.86,Yes
+DEMO-0533,Month-to-month,18,24.52,No
+DEMO-0534,Two year,40,21.24,No
+DEMO-0535,One year,40,43.08,No
+DEMO-0536,Month-to-month,3,45.53,No
+DEMO-0537,Month-to-month,18,39.11,No
+DEMO-0538,Month-to-month,43,23.9,No
+DEMO-0539,Two year,59,35.53,No
+DEMO-0540,Month-to-month,13,52.94,No
+DEMO-0541,Two year,72,27.95,No
+DEMO-0542,One year,53,39.04,No
+DEMO-0543,One year,45,61.49,No
+DEMO-0544,Two year,38,101.26,No
+DEMO-0545,One year,59,103.54,No
+DEMO-0546,Month-to-month,12,58.29,Yes
+DEMO-0547,Month-to-month,62,31.21,No
+DEMO-0548,Month-to-month,21,45.11,No
+DEMO-0549,Month-to-month,69,84.46,No
+DEMO-0550,Month-to-month,13,58.51,No
+DEMO-0551,Month-to-month,18,74.32,No
+DEMO-0552,One year,20,90.47,Yes
+DEMO-0553,Month-to-month,5,82.9,No
+DEMO-0554,Month-to-month,4,102.37,Yes
+DEMO-0555,Month-to-month,10,27.31,No
+DEMO-0556,Month-to-month,30,47.8,Yes
+DEMO-0557,Two year,55,22.31,No
+DEMO-0558,Month-to-month,2,69.55,Yes
+DEMO-0559,Month-to-month,13,78.63,Yes
+DEMO-0560,Month-to-month,7,43.63,No
+DEMO-0561,Month-to-month,6,24.38,No
+DEMO-0562,Month-to-month,46,63.99,No
+DEMO-0563,Month-to-month,12,35.27,No
+DEMO-0564,Month-to-month,22,37.87,Yes
+DEMO-0565,Month-to-month,12,55.99,No
+DEMO-0566,Two year,64,110.67,No
+DEMO-0567,Month-to-month,12,53.92,No
+DEMO-0568,One year,37,87.8,No
+DEMO-0569,Month-to-month,24,55.13,No
+DEMO-0570,Month-to-month,12,58.31,No
+DEMO-0571,Two year,61,32.59,No
+DEMO-0572,Month-to-month,6,36.91,No
+DEMO-0573,Two year,72,93.75,No
+DEMO-0574,Two year,72,60.64,No
+DEMO-0575,One year,33,46.67,No
+DEMO-0576,Month-to-month,14,114.74,Yes
+DEMO-0577,One year,23,104.18,Yes
+DEMO-0578,One year,12,44.64,No
+DEMO-0579,Two year,63,61.12,No
+DEMO-0580,Month-to-month,10,73.99,No
+DEMO-0581,Two year,51,35.12,No
+DEMO-0582,Two year,25,60.45,No
+DEMO-0583,Month-to-month,14,46.55,No
+DEMO-0584,Month-to-month,21,97.6,Yes
+DEMO-0585,Month-to-month,42,28.17,No
+DEMO-0586,Two year,57,115.17,No
+DEMO-0587,Two year,66,41.85,No
+DEMO-0588,Two year,64,51.12,No
+DEMO-0589,One year,53,26.33,No
+DEMO-0590,One year,42,107.55,No
+DEMO-0591,One year,59,99.33,No
+DEMO-0592,One year,43,25.56,No
+DEMO-0593,Two year,72,70.23,No
+DEMO-0594,One year,17,56.89,Yes
+DEMO-0595,Month-to-month,2,77.79,No
+DEMO-0596,Month-to-month,25,51.58,No
+DEMO-0597,Month-to-month,13,111.76,No
+DEMO-0598,One year,37,40.15,No
+DEMO-0599,One year,40,98.56,No
+DEMO-0600,Month-to-month,35,44.96,No
+DEMO-0601,Two year,44,82.0,No
+DEMO-0602,One year,67,60.5,No
+DEMO-0603,Month-to-month,18,70.01,Yes
+DEMO-0604,Month-to-month,7,69.64,Yes
+DEMO-0605,Month-to-month,14,79.72,Yes
+DEMO-0606,Month-to-month,2,25.6,Yes
+DEMO-0607,Month-to-month,40,24.77,No
+DEMO-0608,Month-to-month,2,113.18,Yes
+DEMO-0609,Two year,48,43.55,No
+DEMO-0610,Month-to-month,28,53.61,Yes
+DEMO-0611,Two year,72,42.25,No
+DEMO-0612,One year,39,81.63,No
+DEMO-0613,Two year,69,114.44,No
+DEMO-0614,Month-to-month,6,58.06,No
+DEMO-0615,Month-to-month,8,50.17,No
+DEMO-0616,Two year,30,52.9,No
+DEMO-0617,Month-to-month,28,21.63,No
+DEMO-0618,Month-to-month,21,27.72,Yes
+DEMO-0619,Two year,72,23.66,No
+DEMO-0620,One year,39,50.42,No
+DEMO-0621,Month-to-month,2,114.48,Yes
+DEMO-0622,Month-to-month,22,32.7,No
+DEMO-0623,Two year,47,72.24,No
+DEMO-0624,Month-to-month,10,39.1,No
+DEMO-0625,One year,17,22.57,No
+DEMO-0626,Month-to-month,1,100.19,Yes
+DEMO-0627,Two year,70,31.34,No
+DEMO-0628,Month-to-month,4,32.11,No
+DEMO-0629,Month-to-month,57,98.27,No
+DEMO-0630,Month-to-month,47,42.64,No
+DEMO-0631,One year,45,38.29,No
+DEMO-0632,Two year,35,110.49,No
+DEMO-0633,Month-to-month,5,37.85,No
+DEMO-0634,Month-to-month,33,99.67,No
+DEMO-0635,Two year,59,48.76,No
+DEMO-0636,One year,43,73.87,No
+DEMO-0637,Month-to-month,65,49.17,No
+DEMO-0638,One year,23,51.9,No
+DEMO-0639,Month-to-month,12,109.43,Yes
+DEMO-0640,Two year,62,107.05,No
+DEMO-0641,Month-to-month,23,35.96,No
+DEMO-0642,One year,72,89.27,No
+DEMO-0643,One year,52,32.54,No
+DEMO-0644,One year,43,48.04,No
+DEMO-0645,Month-to-month,5,25.87,No
+DEMO-0646,One year,53,81.84,No
+DEMO-0647,One year,63,89.47,No
+DEMO-0648,Month-to-month,6,91.39,Yes
+DEMO-0649,Month-to-month,21,94.11,Yes
+DEMO-0650,Two year,72,57.29,No
+DEMO-0651,One year,66,36.19,No
+DEMO-0652,Month-to-month,2,19.42,No
+DEMO-0653,One year,24,61.7,No
+DEMO-0654,Month-to-month,36,109.53,Yes
+DEMO-0655,Month-to-month,2,62.53,No
+DEMO-0656,Two year,51,78.74,No
+DEMO-0657,Month-to-month,15,107.92,Yes
+DEMO-0658,Month-to-month,19,102.66,Yes
+DEMO-0659,Month-to-month,39,90.76,Yes
+DEMO-0660,Month-to-month,47,76.46,No
+DEMO-0661,Month-to-month,18,41.49,No
+DEMO-0662,Month-to-month,26,91.62,No
+DEMO-0663,Month-to-month,6,59.51,No
+DEMO-0664,Month-to-month,13,87.51,Yes
+DEMO-0665,Month-to-month,3,40.67,No
+DEMO-0666,Month-to-month,24,110.25,No
+DEMO-0667,One year,51,34.91,No
+DEMO-0668,Two year,54,95.7,No
+DEMO-0669,Month-to-month,23,105.36,No
+DEMO-0670,One year,39,33.75,No
+DEMO-0671,Month-to-month,11,102.91,No
+DEMO-0672,Month-to-month,4,81.5,Yes
+DEMO-0673,Month-to-month,9,77.54,Yes
+DEMO-0674,Two year,69,43.64,No
+DEMO-0675,Month-to-month,43,50.85,No
+DEMO-0676,Two year,60,41.8,No
+DEMO-0677,Month-to-month,6,61.81,Yes
+DEMO-0678,One year,45,81.84,No
+DEMO-0679,Two year,41,89.69,No
+DEMO-0680,Two year,72,87.46,No
+DEMO-0681,Month-to-month,16,52.64,Yes
+DEMO-0682,Month-to-month,24,51.61,Yes
+DEMO-0683,Month-to-month,1,93.06,Yes
+DEMO-0684,Two year,49,113.46,No
+DEMO-0685,Month-to-month,6,40.5,No
+DEMO-0686,Month-to-month,7,59.04,No
+DEMO-0687,Two year,52,45.79,No
+DEMO-0688,Month-to-month,10,113.54,Yes
+DEMO-0689,Month-to-month,29,20.59,No
+DEMO-0690,Two year,48,105.56,No
+DEMO-0691,Month-to-month,72,93.44,Yes
+DEMO-0692,Month-to-month,31,51.19,No
+DEMO-0693,Month-to-month,4,85.0,Yes
+DEMO-0694,Month-to-month,11,54.86,Yes
+DEMO-0695,Month-to-month,59,80.77,Yes
+DEMO-0696,One year,42,60.26,No
+DEMO-0697,Two year,70,107.76,No
+DEMO-0698,One year,29,63.39,No
+DEMO-0699,One year,72,97.79,No
+DEMO-0700,Month-to-month,1,74.9,Yes
+DEMO-0701,One year,31,55.13,No
+DEMO-0702,One year,19,112.77,No
+DEMO-0703,One year,29,37.95,No
+DEMO-0704,Two year,53,107.09,No
+DEMO-0705,One year,56,114.19,No
+DEMO-0706,Month-to-month,1,101.36,Yes
+DEMO-0707,One year,43,78.21,No
+DEMO-0708,Month-to-month,6,79.38,No
+DEMO-0709,Month-to-month,3,109.06,Yes
+DEMO-0710,One year,65,61.01,No
+DEMO-0711,Two year,43,98.96,No
+DEMO-0712,Month-to-month,6,94.14,Yes
+DEMO-0713,Month-to-month,34,102.29,Yes
+DEMO-0714,One year,40,61.75,Yes
+DEMO-0715,Month-to-month,15,82.3,No
+DEMO-0716,Month-to-month,27,27.95,Yes
+DEMO-0717,Month-to-month,4,25.99,No
+DEMO-0718,Month-to-month,9,29.42,Yes
+DEMO-0719,One year,44,90.33,No
+DEMO-0720,One year,48,53.45,No
+DEMO-0721,Month-to-month,5,107.11,No
+DEMO-0722,Two year,56,26.68,No
+DEMO-0723,Two year,66,35.72,No
+DEMO-0724,Month-to-month,13,100.12,Yes
+DEMO-0725,Month-to-month,4,59.59,Yes
+DEMO-0726,Month-to-month,15,40.37,No
+DEMO-0727,Two year,59,94.75,No
+DEMO-0728,Two year,62,41.74,No
+DEMO-0729,Month-to-month,14,113.43,Yes
+DEMO-0730,Month-to-month,16,45.67,No
+DEMO-0731,Month-to-month,7,102.28,Yes
+DEMO-0732,Month-to-month,27,65.52,No
+DEMO-0733,Two year,67,109.72,No
+DEMO-0734,Month-to-month,9,47.74,No
+DEMO-0735,Month-to-month,16,108.74,Yes
+DEMO-0736,Month-to-month,8,48.37,No
+DEMO-0737,Month-to-month,16,62.47,No
+DEMO-0738,One year,58,80.36,No
+DEMO-0739,Month-to-month,7,72.79,Yes
+DEMO-0740,Month-to-month,6,84.07,Yes
+DEMO-0741,Month-to-month,11,86.51,No
+DEMO-0742,Two year,40,44.98,No
+DEMO-0743,One year,44,19.85,No
+DEMO-0744,Month-to-month,14,89.18,Yes
+DEMO-0745,Two year,72,77.23,No
+DEMO-0746,Month-to-month,17,73.65,Yes
+DEMO-0747,Two year,54,67.08,No
+DEMO-0748,Month-to-month,12,109.06,Yes
+DEMO-0749,Two year,72,47.81,No
+DEMO-0750,Month-to-month,5,107.47,Yes
+DEMO-0751,Month-to-month,14,35.29,No
+DEMO-0752,One year,29,86.37,No
+DEMO-0753,Month-to-month,12,110.33,Yes
+DEMO-0754,Month-to-month,28,33.96,No
+DEMO-0755,Month-to-month,7,93.7,Yes
+DEMO-0756,Month-to-month,50,45.49,No
+DEMO-0757,Month-to-month,10,24.73,No
+DEMO-0758,Month-to-month,34,60.83,No
+DEMO-0759,Month-to-month,9,86.8,No
+DEMO-0760,Month-to-month,20,46.49,No
+DEMO-0761,Month-to-month,12,111.18,Yes
+DEMO-0762,One year,59,19.22,No
+DEMO-0763,Month-to-month,20,44.97,Yes
+DEMO-0764,Month-to-month,3,52.14,No
+DEMO-0765,Month-to-month,10,54.98,No
+DEMO-0766,One year,57,48.07,No
+DEMO-0767,Month-to-month,72,21.07,No
+DEMO-0768,Month-to-month,7,39.37,No
+DEMO-0769,One year,54,44.38,No
+DEMO-0770,Month-to-month,31,84.23,No
+DEMO-0771,Two year,71,55.6,No
+DEMO-0772,Two year,72,89.07,No
+DEMO-0773,Month-to-month,4,61.92,Yes
+DEMO-0774,One year,40,52.05,No
+DEMO-0775,Month-to-month,15,34.42,Yes
+DEMO-0776,Month-to-month,27,41.15,No
+DEMO-0777,Month-to-month,16,106.45,No
+DEMO-0778,One year,63,63.15,No
+DEMO-0779,Two year,67,49.41,No
+DEMO-0780,Month-to-month,29,40.18,No
+DEMO-0781,One year,72,104.03,No
+DEMO-0782,Month-to-month,9,87.31,Yes
+DEMO-0783,Month-to-month,11,86.36,Yes
+DEMO-0784,Two year,41,97.05,No
+DEMO-0785,One year,53,42.41,No
+DEMO-0786,Month-to-month,25,89.91,No
+DEMO-0787,Two year,56,25.93,No
+DEMO-0788,Month-to-month,8,83.5,Yes
+DEMO-0789,Month-to-month,3,50.26,No
+DEMO-0790,Month-to-month,11,83.2,No
+DEMO-0791,Two year,51,40.98,No
+DEMO-0792,Month-to-month,6,53.29,No
+DEMO-0793,Two year,34,84.01,No
+DEMO-0794,One year,50,110.13,No
+DEMO-0795,Month-to-month,16,52.05,No
+DEMO-0796,One year,72,35.41,No
+DEMO-0797,Month-to-month,23,31.09,Yes
+DEMO-0798,One year,40,84.12,No
+DEMO-0799,One year,27,105.75,Yes
+DEMO-0800,One year,36,20.65,No
