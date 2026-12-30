@@ -17,6 +17,8 @@
     body { margin:0; font-family:Inter,Segoe UI,system-ui,sans-serif; color:var(--ink); background:var(--canvas); }
     button,input,select { font:inherit; }
     .shell { min-height:100vh; display:grid; grid-template-columns:252px 1fr; }
+    body, main, .card { max-width:100%; }
+    .panel { overflow-x:auto; }
     .sidebar { position:sticky; top:0; height:100vh; padding:24px 18px; color:#fff;
       background:linear-gradient(170deg,var(--green-800),var(--green-950)); }
     .brand { display:flex; align-items:center; gap:11px; margin-bottom:8px; }
@@ -90,6 +92,7 @@
     .predict-result strong { display:block; font-size:42px; color:var(--green-700); }
     .predict-button { border:0; border-radius:9px; background:var(--green-700); color:#fff;
       padding:11px 16px; cursor:pointer; font-weight:700; margin-top:12px; }
+    .noscript { margin:16px; padding:12px 16px; border-radius:10px; background:#fff3cd; color:#664d03; }
     .mobile-menu { display:none; }
     @media(max-width:900px) {
       .shell { grid-template-columns:1fr; }
@@ -116,6 +119,7 @@
   </style>
 </head>
 <body>
+  <noscript><div class="noscript">TelcoGuard needs JavaScript enabled to switch dashboard sections and run predictions.</div></noscript>
   <div class="shell">
     <aside class="sidebar">
       <div class="brand"><img src="logo.png" alt=""><strong>Telco<span>Guard</span></strong></div>
