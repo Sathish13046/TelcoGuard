@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TelcoGuard - Customer Leaving Alert</title>
+  <meta name="description" content="Customer retention and churn prediction dashboard">
+  <link rel="icon" href="logo.png">
+  <style>
+    :root {
+      --green-950:#0a1710; --green-900:#112a1e; --green-800:#163425;
+      --green-700:#1f4d36; --green-600:#2f6b4a; --green-500:#3f7d58;
+      --green-300:#9cc5a1; --green-100:#e4efe5; --canvas:#f5f7f3;
+      --ink:#17201b; --muted:#647067; --line:#dce4da; --white:#fff;
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Inter,Segoe UI,system-ui,sans-serif; color:var(--ink); background:var(--canvas); }
+    button,input,select { font:inherit; }
+    .shell { min-height:100vh; display:grid; grid-template-columns:252px 1fr; }
+    .sidebar { position:sticky; top:0; height:100vh; padding:24px 18px; color:#fff;
+      background:linear-gradient(170deg,var(--green-800),var(--green-950)); }
+    .brand { display:flex; align-items:center; gap:11px; margin-bottom:8px; }
+    .brand img { width:48px; height:48px; border-radius:12px; box-shadow:0 0 0 1px var(--green-500); }
+    .brand strong { font-size:23px; letter-spacing:-.5px; }
+    .brand span { color:var(--green-300); }
+    .tagline { margin:12px 2px 22px; color:#c0d1c4; font-size:12px; line-height:1.5; }
+    .nav { display:grid; gap:5px; }
+    .nav button { border:0; border-radius:10px; background:transparent; color:#dfe9e1;
+      padding:11px 12px; text-align:left; cursor:pointer; transition:.15s; }
+    .nav button:hover { background:rgba(255,255,255,.08); transform:translateX(2px); }
+    .nav button.active { background:#fff; color:var(--green-900); font-weight:700;
+      box-shadow:0 5px 16px rgba(0,0,0,.12); }
+    .source { margin-top:24px; padding:14px; border-radius:12px; background:rgba(255,255,255,.07); }
+    .source small { display:block; color:#b7cbbb; margin-bottom:8px; }
+    .source strong { font-size:13px; }
+    main { min-width:0; padding:30px 34px 50px; }
+    .topbar { display:flex; align-items:center; justify-content:space-between; margin-bottom:18px; }
+    .topbar h1 { margin:0; font-size:26px; letter-spacing:-.5px; }
+    .status { color:var(--green-700); background:var(--green-100); border-radius:999px;
+      padding:8px 12px; font-size:12px; font-weight:700; }
+    .hero { display:flex; align-items:flex-end; justify-content:space-between; gap:20px;
+      min-height:126px; margin-bottom:18px; padding:25px 28px; border-radius:18px; color:#fff;
+      background:radial-gradient(circle at 92% 0%,rgba(156,197,161,.35),transparent 42%),linear-gradient(120deg,#0b1a12,#1f4d36); }
+    .hero h2 { margin:0 0 5px; font-size:31px; }
+    .hero p { margin:0; color:#cee0d2; }
+    .hero-badge { flex:none; border:1px solid rgba(255,255,255,.22); border-radius:12px;
+      padding:12px 14px; background:rgba(255,255,255,.08); text-align:right; }
+    .hero-badge strong { display:block; font-size:19px; }
+    .hero-badge span { font-size:11px; color:#cee0d2; }
+    .kpis { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin-bottom:18px; }
+    .card { background:var(--white); border:1px solid var(--line); border-radius:14px;
+      box-shadow:0 5px 18px rgba(17,42,30,.055); }
+    .kpi { padding:17px 18px; border-left:4px solid var(--accent,var(--green-600)); }
+    .kpi small { display:block; color:var(--muted); margin-bottom:7px; }
+    .kpi strong { font-size:27px; }
+    .grid { display:grid; grid-template-columns:1.15fr .85fr; gap:18px; }
+    .panel { padding:20px; }
+    .panel h3 { margin:0 0 16px; font-size:16px; }
+    .chart { height:220px; display:flex; align-items:flex-end; gap:16px; padding:18px 10px 0;
+      border-bottom:1px solid var(--line); background:linear-gradient(to top,#f8faf7 1px,transparent 1px); background-size:100% 44px; }
+    .bar-wrap { flex:1; height:100%; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; }
+    .bar { width:62%; min-width:28px; border-radius:8px 8px 0 0; background:var(--green-600); transition:.3s; }
+    .bar-wrap:nth-child(2) .bar { background:var(--green-300); }
+    .bar-wrap:nth-child(3) .bar { background:#7fae88; }
+    .bar-wrap span { margin-top:8px; font-size:11px; color:var(--muted); }
+    .donut-row { display:flex; align-items:center; justify-content:center; gap:26px; min-height:220px; }
+    .donut { width:150px; height:150px; border-radius:50%; background:conic-gradient(var(--green-700) 0 27%,var(--green-300) 27% 100%);
+      position:relative; }
+    .donut:after { content:"27%"; position:absolute; inset:30px; display:grid; place-items:center;
+      border-radius:50%; background:#fff; font-size:22px; font-weight:800; }
+    .legend { display:grid; gap:12px; font-size:13px; }
+    .legend div { display:flex; align-items:center; gap:8px; }
+    .dot { width:10px; height:10px; border-radius:50%; background:var(--green-700); }
+    .dot.light { background:var(--green-300); }
+    .view { display:none; }
+    .view.active { display:block; }
+    .table { width:100%; border-collapse:collapse; }
+    .table th,.table td { text-align:left; padding:12px; border-bottom:1px solid var(--line); font-size:13px; }
+    .table th { color:var(--muted); background:#f8faf7; }
+    .risk { display:inline-block; padding:5px 9px; border-radius:999px; font-size:11px; font-weight:700; }
+    .risk.high { color:#991b1b; background:#fee2e2; } .risk.medium { color:#854d0e; background:#fef3c7; } .risk.low { color:#166534; background:#dcfce7; }
+    .controls { display:flex; gap:10px; margin-bottom:14px; }
+    .controls input,.controls select { border:1px solid var(--line); border-radius:9px; padding:10px 12px; background:#fff; }
+    .controls input { flex:1; }
+    .predict-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+    label { display:grid; gap:7px; color:var(--muted); font-size:12px; }
+    label input,label select { width:100%; border:1px solid var(--line); border-radius:9px; padding:11px; background:#fff; color:var(--ink); }
+    .predict-result { display:grid; place-items:center; min-height:180px; text-align:center;
+      border-radius:14px; background:linear-gradient(135deg,#f1f7f2,#fff); border:1px solid var(--line); }
+    .predict-result strong { display:block; font-size:42px; color:var(--green-700); }
+    .predict-button { border:0; border-radius:9px; background:var(--green-700); color:#fff;
+      padding:11px 16px; cursor:pointer; font-weight:700; margin-top:12px; }
+    .mobile-menu { display:none; }
+    @media(max-width:900px) {
+      .shell { grid-template-columns:1fr; }
+      .sidebar { position:relative; height:auto; padding:16px; }
+      .tagline,.source { display:none; }
+      .brand { margin:0; }
+      .brand img { width:40px;height:40px; }
+      .nav { display:flex; overflow:auto; margin-top:14px; }
+      .nav button { flex:none; }
+      main { padding:22px 16px 40px; }
+      .kpis { grid-template-columns:repeat(2,1fr); }
+      .grid,.predict-grid { grid-template-columns:1fr; }
+    }
+    @media(max-width:560px) {
+      .topbar h1 { font-size:21px; }
+      .status { display:none; }
+      .hero { min-height:145px; }
+      .hero h2 { font-size:24px; }
+      .hero-badge { display:none; }
+      .kpis { gap:8px; }
+      .kpi { padding:14px; }
+      .kpi strong { font-size:21px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><img src="logo.png" alt=""><strong>Telco<span>Guard</span></strong></div>
+      <p class="tagline">AI-POWERED CUSTOMER RETENTION &amp; CHURN PREDICTION</p>
+      <nav class="nav" aria-label="Dashboard sections">
+        <button class="active" data-view="overview">Overview</button>
+        <button data-view="analytics">Customer Analytics</button>
+        <button data-view="prediction">Customer Prediction</button>
+        <button data-view="alerts">Leaving Alerts</button>
+        <button data-view="performance">Model Performance</button>
+      </nav>
+      <div class="source"><small>Data source</small><strong>Demo Telco dataset</strong></div>
+    </aside>
+    <main>
+      <div class="topbar"><h1 id="pageTitle">Overview</h1><div class="status">DEMO DASHBOARD</div></div>
+
+      <section id="overview" class="view active">
+        <div class="hero"><div><h2>Customer Leaving Alert</h2><p>A snapshot of customer retention and churn risk</p></div>
+          <div class="hero-badge"><strong>7,043</strong><span>CUSTOMERS ANALYSED</span></div></div>
+        <div class="kpis">
+          <div class="card kpi" style="--accent:#1f4d36"><small>Total customers</small><strong>7,043</strong></div>
+          <div class="card kpi" style="--accent:#3f7d58"><small>Actual churned</small><strong>1,869</strong></div>
+          <div class="card kpi" style="--accent:#7fae88"><small>Actual stayed</small><strong>5,174</strong></div>
+          <div class="card kpi" style="--accent:#1f4d36"><small>Historical churn rate</small><strong>26.5%</strong></div>
+        </div>
+        <div class="grid">
+          <div class="card panel"><h3>Customers by contract type</h3>
+            <div class="chart"><div class="bar-wrap"><div class="bar" style="height:88%"></div><span>Month-to-month</span></div>
+              <div class="bar-wrap"><div class="bar" style="height:43%"></div><span>One year</span></div>
+              <div class="bar-wrap"><div class="bar" style="height:31%"></div><span>Two year</span></div></div></div>
+          <div class="card panel"><h3>Churn distribution</h3>
+            <div class="donut-row"><div class="donut"></div><div class="legend">
+              <div><i class="dot"></i>Left 1,869</div><div><i class="dot light"></i>Stayed 5,174</div></div></div></div>
+        </div>
+      </section>
+
+      <section id="analytics" class="view">
+        <div class="hero"><div><h2>Customer Analytics</h2><p>Search and filter customer records</p></div></div>
+        <div class="card panel">
+          <div class="controls"><input id="search" type="search" placeholder="Search customer ID" oninput="filterRows()">
+            <select id="riskFilter" onchange="filterRows()"><option value="">All risk levels</option><option>High</option><option>Medium</option><option>Low</option></select></div>
+          <table class="table"><thead><tr><th>Customer ID</th><th>Contract</th><th>Tenure</th><th>Monthly charge</th><th>Risk</th></tr></thead>
+            <tbody id="customerRows"></tbody></table>
+        </div>
+      </section>
+
+      <section id="prediction" class="view">
+        <div class="hero"><div><h2>Customer Prediction</h2><p>Estimate churn likelihood for a customer</p></div></div>
+        <div class="predict-grid">
+          <div class="card panel"><h3>Customer details</h3>
+            <label>Contract type<select id="contract"><option>Month-to-month</option><option>One year</option><option>Two year</option></select></label>
+            <div style="height:12px"></div><label>Tenure (months)<input id="tenure" type="number" min="0" max="72" value="12"></label>
+            <div style="height:12px"></div><label>Monthly charges<input id="charges" type="number" min="0" max="200" value="70"></label>
+            <button class="predict-button" onclick="predict()">Predict churn risk</button>
+          </div>
+          <div class="card predict-result"><div><small>Estimated probability of leaving</small><strong id="probability">68.4%</strong><div id="predictionRisk" class="risk medium">Medium risk</div></div></div>
+        </div>
+      </section>
+
+      <section id="alerts" class="view">
+        <div class="hero"><div><h2>Leaving Alerts</h2><p>Customers ranked by estimated churn risk</p></div></div>
+        <div class="kpis">
+          <div class="card kpi" style="--accent:#dc2626"><small>High risk</small><strong>238</strong></div>
+          <div class="card kpi" style="--accent:#eab308"><small>Medium risk</small><strong>614</strong></div>
+          <div class="card kpi" style="--accent:#16a34a"><small>Low risk</small><strong>1,017</strong></div>
+          <div class="card kpi" style="--accent:#1f4d36"><small>Customers reviewed</small><strong>1,869</strong></div>
+        </div>
+        <div class="card panel"><h3>High-risk customers</h3><table class="table"><thead><tr><th>Customer ID</th><th>Contract</th><th>Tenure</th><th>Probability</th><th>Risk</th></tr></thead>
+          <tbody><tr><td>7583-AXMLO</td><td>Month-to-month</td><td>2 months</td><td>91.2%</td><td><span class="risk high">High</span></td></tr>
+          <tr><td>4472-VOQEP</td><td>Month-to-month</td><td>4 months</td><td>86.8%</td><td><span class="risk high">High</span></td></tr>
+          <tr><td>2841-RFQCM</td><td>One year</td><td>8 months</td><td>74.5%</td><td><span class="risk high">High</span></td></tr></tbody></table></div>
+      </section>
+
+      <section id="performance" class="view">
+        <div class="hero"><div><h2>Model Performance</h2><p>Evaluation on unseen customer records</p></div></div>
+        <div class="kpis">
+          <div class="card kpi" style="--accent:#1f4d36"><small>Accuracy</small><strong>80.2%</strong></div>
+          <div class="card kpi" style="--accent:#3f7d58"><small>Precision</small><strong>67.4%</strong></div>
+          <div class="card kpi" style="--accent:#7fae88"><small>Recall</small><strong>54.1%</strong></div>
+          <div class="card kpi" style="--accent:#1f4d36"><small>ROC-AUC</small><strong>0.842</strong></div>
+        </div>
+        <div class="card panel"><h3>Model summary</h3><p>The demo model was evaluated on a stratified 80:20 train/test split. Scores are illustrative until connected to the full model pipeline.</p>
+          <table class="table"><thead><tr><th>Metric</th><th>Score</th></tr></thead><tbody><tr><td>F1-score</td><td>60.0%</td></tr><tr><td>Test customers</td><td>1,409</td></tr><tr><td>Decision threshold</td><td>50%</td></tr></tbody></table></div>
+      </section>
+    </main>
+  </div>
+  <script>
+    const customers = [
+      {id:"7583-AXMLO",contract:"Month-to-month",tenure:"2 months",charge:"88.40",risk:"High"},
+      {id:"4472-VOQEP",contract:"Month-to-month",tenure:"4 months",charge:"74.95",risk:"High"},
+      {id:"2841-RFQCM",contract:"One year",tenure:"8 months",charge:"91.20",risk:"High"},
+      {id:"9301-MBPWL",contract:"Two year",tenure:"42 months",charge:"57.40",risk:"Low"},
+      {id:"1532-GXDKP",contract:"Two year",tenure:"60 months",charge:"64.75",risk:"Low"},
+      {id:"6217-TRKCN",contract:"One year",tenure:"24 months",charge:"69.30",risk:"Medium"}
+    ];
+    function renderRows(items) {
+      document.getElementById("customerRows").innerHTML = items.map(c =>
+        `<tr><td>${c.id}</td><td>${c.contract}</td><td>${c.tenure}</td><td>$${c.charge}</td><td><span class="risk ${c.risk.toLowerCase()}">${c.risk}</span></td></tr>`
+      ).join("");
+    }
+    function filterRows() {
+      const query=document.getElementById("search").value.toLowerCase();
+      const risk=document.getElementById("riskFilter").value;
+      renderRows(customers.filter(c => c.id.toLowerCase().includes(query) && (!risk || c.risk===risk)));
+    }
+    function predict() {
+      const contract=document.getElementById("contract").value;
+      const tenure=Number(document.getElementById("tenure").value)||0;
+      const charges=Number(document.getElementById("charges").value)||0;
+      let probability=charges>70?12:0;
+      probability+=contract==="Month-to-month"?38:contract==="One year"?16:5;
+      probability+=tenure<12?22:tenure<24?12:4;
+      probability=Math.min(96,Math.max(8,probability));
+      const level=probability>=70?"High":probability>=40?"Medium":"Low";
+      document.getElementById("probability").textContent=probability.toFixed(1)+"%";
+      const badge=document.getElementById("predictionRisk");
+      badge.textContent=level+" risk";
+      badge.className="risk "+level.toLowerCase();
+    }
+    renderRows(customers);
+    document.querySelectorAll(".nav button").forEach(button=>{
+      button.addEventListener("click",()=>{
+        document.querySelectorAll(".nav button").forEach(b=>b.classList.remove("active"));
+        document.querySelectorAll(".view").forEach(v=>v.classList.remove("active"));
+        button.classList.add("active");
+        document.getElementById(button.dataset.view).classList.add("active");
+        document.getElementById("pageTitle").textContent=button.textContent;
+        window.scrollTo({top:0,behavior:"smooth"});
+      });
+    });
+  </script>
+</body>
+</html>
